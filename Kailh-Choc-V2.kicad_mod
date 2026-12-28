@@ -1,0 +1,108 @@
+(footprint "Kailh-Choc-V2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.45 0)
+		(layer "Dwgs.User")
+		(uuid "bb583f4f-d722-4737-806f-83f25bae515f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Kailh-Choc-V2"
+		(at 0 6 0)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "af895e22-cae5-443f-90de-79e621bb24cd")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6dbf124-2423-4212-9419-4489b766de7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Kailh Choc V2 Low Profile Keyswitch"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "448bed67-ee15-43c5-aa8e-80318d127710")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.6 3.73)
+		(end 1.6 6.13)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "7614fe9e-a735-44a2-bf31-58a52df82b5b")
+	)
+	(fp_rect
+		(start -7 -7)
+		(end 7 7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e69ae985-4d41-4b74-a078-9dc6ce7ecd49")
+	)
+	(pad "" np_thru_hole oval
+		(at -5 5.15 180)
+		(size 1.5 2)
+		(drill oval 1.5 2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "71913700-51d9-433b-865a-5199bc085c94")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0 180)
+		(size 5 5)
+		(drill 5.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "bfbecef6-916a-4252-bc7f-40dd0fd82e99")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -6 180)
+		(size 2.3 2.3)
+		(drill 1.45)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "328eac1d-493e-44a2-8426-935f2b1322e3")
+	)
+	(pad "2" thru_hole circle
+		(at 5 -3.8 180)
+		(size 2.3 2.3)
+		(drill 1.45)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "b36d9a1b-991c-489b-bcde-8b7e4dac01fe")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,117 @@
+(footprint "Choc-V2-Stabilizer-PCBMount"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Choc V2 Stabilizer - PCB Mount (dimensions derived from Salicylic-acid3/KiCAD_FootPrint, MIT)")
+	(property "Reference" "REF**"
+		(at 0 5.05 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "6be6f3f1-3ccc-46bd-85d2-659eca50dc96")
+		(effects
+			(font
+				(size 0.375 0.375)
+				(thickness 0.05)
+			)
+		)
+	)
+	(property "Value" "Choc-V2-Stabilizer-PCBMount"
+		(at -6.997501 -8.12 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "93dddf26-14e0-4cb3-a90c-e00697465bbd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59f6c4d4-4654-4056-98ed-701322b3b36a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Choc V2 Stabilizer - PCB Mount"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3b53f3ba-20a2-4eaa-8a31-9eb17f91312b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3 -3.75)
+		(end 3 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "0f14c5f2-b828-4d6a-a04b-6055507d9e47")
+	)
+	(fp_circle
+		(center 0 -6.2)
+		(end 3 -6.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "a53a9fba-44ae-4bcf-a404-3e57119c078f")
+	)
+	(fp_circle
+		(center 0 8.24)
+		(end 3 8.24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "9bf5f0e2-f9b3-4ad8-98e9-fa228b6212cd")
+	)
+	(fp_text user "Wire Side"
+		(at 0 5.75 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "30398167-3c33-4929-bc35-b994b807e247")
+		(effects
+			(font
+				(size 0.375 0.375)
+				(thickness 0.05)
+			)
+		)
+	)
+	(pad "" np_thru_hole oval
+		(at 0 -6.2 180)
+		(size 3.2 3.4)
+		(drill oval 3.2 3.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "048d6d03-c158-42c1-81e1-8d9a48447292")
+	)
+	(pad "" np_thru_hole oval
+		(at 0 8.24 180)
+		(size 3 4)
+		(drill oval 3 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a675c266-a2d3-4b18-97da-bc97614d212a")
+	)
+	(embedded_fonts no)
+)

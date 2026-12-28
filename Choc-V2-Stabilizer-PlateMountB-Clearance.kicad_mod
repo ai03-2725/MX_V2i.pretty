@@ -1,0 +1,83 @@
+(footprint "Choc-V2-Stabilizer-PlateMountB-Clearance"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Choc V2 Stabilizer Clearance - Plate Mount Variant B (dimensions derived from Keebio-Parts.pretty, MIT)")
+	(property "Reference" "REF**"
+		(at 0 3.55 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "b34eb3fd-b511-4a12-833a-755ef5bc28d7")
+		(effects
+			(font
+				(size 0.375 0.375)
+				(thickness 0.05)
+			)
+		)
+	)
+	(property "Value" "Choc-V2-Stabilizer-PlateMountB-Clearance"
+		(at 0 -7.9375 0)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "ff134234-80b0-49ab-b18d-7205ce3883bb")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a0b7c561-e39c-43d6-8e35-a607899681d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Choc V2 Stabilizer Clearance - Plate Mount Variant B"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20c13ac3-90f3-4b1b-91f0-88aa7767a63c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.25 -4.75)
+		(end 3.25 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "58ea5f3c-df7e-44c3-9e65-764eaaf0d7b1")
+	)
+	(fp_text user "Wire Side"
+		(at 0 4.25 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "7814db2a-984c-439b-9dc6-fb37a9c67123")
+		(effects
+			(font
+				(size 0.375 0.375)
+				(thickness 0.05)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
