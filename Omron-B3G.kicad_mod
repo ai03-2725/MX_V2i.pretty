@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 2.5 0)
 		(layer "Dwgs.User")
-		(uuid "1b7d1c76-5202-4bf7-973c-c73ebd9ab542")
+		(uuid "26cdb3df-c6ea-4378-967e-1f8fd1e04a9b")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -18,7 +18,7 @@
 		(at 0 -7.9375 0)
 		(layer "Dwgs.User")
 		(hide yes)
-		(uuid "90a82f56-3d85-4fd9-9471-7322cd5681ba")
+		(uuid "05e5cfaa-826f-4767-a539-6fd5d156d3b3")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2bc8c0b6-156a-497b-b3e3-98680583cd1a")
+		(uuid "32559539-db93-407d-a048-b2dc46b285f3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c181b250-9ef6-4cb3-9278-b19cc65a1c70")
+		(uuid "8616a181-5cc1-4e66-bdf5-fe03ca96ff18")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -49,7 +49,7 @@
 		)
 	)
 	(attr through_hole)
-	(duplicate_pad_numbers_are_jumpers no)
+	(duplicate_pad_numbers_are_jumpers yes)
 	(fp_rect
 		(start -6.75 -6.75)
 		(end 6.75 6.75)
@@ -59,7 +59,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "1be34647-e9ab-430a-945c-8061457faf8e")
+		(uuid "2b717aaa-2924-4b5e-9d81-56684db0dce4")
 	)
 	(pad "1" thru_hole circle
 		(at -5 5)
@@ -67,7 +67,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "B.Mask")
 		(remove_unused_layers no)
-		(uuid "9a322e93-6097-4424-882f-2c3a6301e647")
+		(uuid "8a7e8fc8-2780-4bd2-889d-4ffe2fad8758")
 	)
 	(pad "1" thru_hole circle
 		(at 5 5)
@@ -75,7 +75,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "B.Mask")
 		(remove_unused_layers no)
-		(uuid "f782575c-d92c-4a66-8171-a3ff4fe4acde")
+		(uuid "194e3ace-1922-4b35-be04-c7a100b5d877")
 	)
 	(pad "2" thru_hole circle
 		(at 0 5)
@@ -83,7 +83,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "B.Mask")
 		(remove_unused_layers no)
-		(uuid "cd71ca89-c9a9-4fd6-b6f4-9077fc7e74e9")
+		(uuid "2a394bf3-acc9-4c88-8c2c-b31bd2b393d1")
 	)
 	(embedded_fonts no)
 )

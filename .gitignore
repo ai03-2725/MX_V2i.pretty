@@ -1,0 +1,25 @@
+# KiCad footprint & library backups
+*.bak
+*.bck
+*.kicad_mod-bak
+*.kicad_sym-bak
+*-bak
+*-bak*
+*-backups/
+_autosave-*
+*~
+~*
+*.tmp
+
+# KiCad lock and cache files
+~*.lck
+*.lck
+\#auto_saved_files\#
+fp-info-cache
+.history/
+
+# OS & editor things
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

@@ -7,7 +7,7 @@
 		(at 0 4.05 0)
 		(unlocked yes)
 		(layer "Cmts.User")
-		(uuid "231aab34-80ac-49bd-9865-1fdd2c7b912b")
+		(uuid "4b1859bd-e205-43e5-aece-79a11e0bcd86")
 		(effects
 			(font
 				(size 0.375 0.375)
@@ -19,7 +19,7 @@
 		(at 0 -7.9375 0)
 		(layer "Dwgs.User")
 		(hide yes)
-		(uuid "0ce6c64c-d695-4a9a-b0ae-1d4389a0f506")
+		(uuid "5f85b7ac-ff7f-42b2-a40e-4b209372a1c4")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "B.Fab")
 		(hide yes)
-		(uuid "eb6cc89b-a633-4d6c-8936-6b7ad56899a9")
+		(uuid "c3915108-eea9-4940-ac6b-d38bca3a9ed9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "B.Fab")
 		(hide yes)
-		(uuid "a83fb8d1-2dc0-4843-878e-9b7e1e4c221f")
+		(uuid "dcc5748c-e710-4ae4-ad3c-f4edfd823611")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,7 +64,7 @@
 		)
 		(fill no)
 		(layer "B.CrtYd")
-		(uuid "4497b3a5-5a4a-453d-bf92-89b7160a9b4b")
+		(uuid "7f4efe85-b09d-4550-8486-d6d6577bbea3")
 	)
 	(fp_circle
 		(center 0.05 -6.985)
@@ -75,7 +75,7 @@
 		)
 		(fill no)
 		(layer "B.CrtYd")
-		(uuid "8d5bb413-d247-42ff-8d2e-f929d09a0648")
+		(uuid "45cb3fbb-2167-49aa-81fd-69f2bd8c411c")
 	)
 	(fp_rect
 		(start -3.4 -10)
@@ -86,13 +86,13 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "7f23ca25-296a-420d-b74f-e91217e605b2")
+		(uuid "f39d91fb-690c-4a5f-8191-bc11ced0e7d0")
 	)
 	(fp_text user "Wire Side"
 		(at 0 4.75 0)
 		(unlocked yes)
 		(layer "Cmts.User")
-		(uuid "abdccd0d-ae79-4d79-b744-1571a01dd054")
+		(uuid "7233becf-b78b-4b56-8111-1a40b56afc2e")
 		(effects
 			(font
 				(size 0.375 0.375)
@@ -105,25 +105,14 @@
 		(size 3.048 3.048)
 		(drill 3.048)
 		(layers "*.Cu" "*.Mask")
-		(uuid "3ace009b-de73-4140-adc4-6cb127f2cc86")
+		(uuid "bbcf2b9a-d37c-4eb3-a511-760d4340a285")
 	)
 	(pad "" np_thru_hole circle
 		(at 0 8.255)
 		(size 3.9878 3.9878)
 		(drill 3.9878)
 		(layers "*.Cu" "*.Mask")
-		(uuid "508cf17d-dfd1-44fa-b17d-6c8c5afbbf2b")
+		(uuid "2a391de8-31a0-469b-822c-b787f024f1a4")
 	)
 	(embedded_fonts no)
-	(model "./MX-Hotswap-Socket.step"
-		(offset
-			(xyz -4.815 0.86 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 90 0 0)
-		)
-	)
 )

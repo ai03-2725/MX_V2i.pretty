@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at 0 8.55 0)
 		(layer "Cmts.User")
-		(uuid "c1edc31c-ac26-421c-86aa-0876a02da688")
+		(uuid "f2573739-cf12-4e6c-984c-d79b98e64cc0")
 		(effects
 			(font
 				(size 0.375 0.375)
@@ -19,7 +19,7 @@
 		(at 0 -7.9375 0)
 		(layer "Dwgs.User")
 		(hide yes)
-		(uuid "c74227d3-1301-40fe-a457-7f4131d28708")
+		(uuid "ac96e692-44ab-4ea9-ae0d-70fd9bd59aec")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d22b424f-3c16-4ac5-8b70-411b16c55a88")
+		(uuid "1e848dcc-c696-4bf6-8e99-d2e48899f68a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c8a0b6d5-53d8-48ba-a97d-4152baefdf89")
+		(uuid "08ee464e-9e83-4256-ba8e-70b43bec912e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,13 +64,13 @@
 		)
 		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "3d139e7a-048d-46d3-a54f-7489222b664e")
+		(uuid "e426c823-cb3d-40c3-b870-eeb7dbbfa4ee")
 	)
 	(fp_text user "Wire Side"
 		(at 0 9.25 0)
 		(unlocked yes)
 		(layer "Cmts.User")
-		(uuid "3bf7e0de-6c91-445a-9bca-49c9eaf73adb")
+		(uuid "a7460f77-ad38-4042-b8ea-7561c7d88271")
 		(effects
 			(font
 				(size 0.375 0.375)
@@ -79,15 +79,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "./Gateron-KS33-Socket.step"
-		(offset
-			(xyz 5.025 -7.925 -3.5)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -90 0 180)
-		)
-	)
 )
